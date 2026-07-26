@@ -1,0 +1,11 @@
+services:
+  redis:
+    image: redis:7
+    container_name: rockplayerapi-redis
+    ports:
+      - "6380:6379"
+    volumes:
+      - rockplayerapi-redis-data:/data
+
+volumes:
+  rockplayerapi-redis-data:

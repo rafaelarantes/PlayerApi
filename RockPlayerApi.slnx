@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="RockPlayerApi.Api/RockPlayerApi.Api.csproj" />
+  <Project Path="RockPlayerApi.Application/RockPlayerApi.Application.csproj" />
+  <Project Path="RockPlayerApi.Domain/RockPlayerApi.Domain.csproj" />
+  <Project Path="RockPlayerApi.Infrastructure/RockPlayerApi.Infrastructure.csproj" />
+  <Project Path="RockPlayerApi.Tests/RockPlayerApi.Tests.csproj" />
+</Solution>
