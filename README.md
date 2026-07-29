@@ -2,16 +2,7 @@
 
 RockPlayerApi is the backend that turns a [RockRecommender](https://github.com/rafaelarantes/RockRecommender) recommendation into a song you can actually listen to. RockRecommender only ever returns a band, a title and a song id, it doesn't play anything. RockPlayerApi asks RockRecommender for the next song, finds where to play it through a music provider adapter (YouTube for now), caches that lookup in Redis, and exposes all of this to the Angular front-end, [RockPlayerWeb](https://github.com/rafaelarantes/RockPlayerWeb). It has no database of its own.
 
-It is the companion code for an 8-part blog series:
-
-1. [Introducing RockPlayer](https://devfullstack.net/blog/introducing-rockplayer)
-2. [Adapters: isolating the YouTube provider](https://devfullstack.net/blog/adapters-isolating-the-youtube-provider)
-3. [No database: caching lookups with Redis](https://devfullstack.net/blog/no-database-caching-lookups-with-redis)
-4. [Angular 22 in practice](https://devfullstack.net/blog/angular-22-in-practice)
-5. [Building the RockPlayer API, layer by layer](https://devfullstack.net/blog/building-the-rockplayer-api)
-6. [The YouTube adapter: finding and playing the full song](https://devfullstack.net/blog/the-youtube-adapter-finding-and-playing-the-song)
-7. [RockPlayer in Angular 22: structure and onboarding](https://devfullstack.net/blog/rockplayer-in-angular-22-onboarding)
-8. [Putting it all together](https://devfullstack.net/blog/rockplayer-putting-it-all-together)
+It is the companion code for the [RockPlayer: actually playing what RockRecommender recommends](https://devfullstack.net/blog/series-rockplayer) blog series.
 
 ## Solution structure
 
